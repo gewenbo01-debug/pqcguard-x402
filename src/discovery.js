@@ -199,6 +199,22 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             asset: BASE_USDC_ADDRESS,
             payTo: PAY_TO_ADDRESS,
           },
+          requestBody: {
+            required: true,
+            content: {
+              "application/json": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    text: { type: "string" },
+                    domain: { type: "string" },
+                    target: { type: "string" },
+                  },
+                },
+                example: { text: "ssl_protocols TLSv1.2; ssl_ecdh_curve prime256v1;", domain: "api.example.com" },
+              },
+            },
+          },
           responses: {
             200: { description: "CycloneDX 1.6 CBOM + patches", content: { "application/json": { example: cbomSample } } },
             402: { description: "Payment Required (x402 Base USDC)" },
@@ -214,6 +230,22 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             network: "eip155:8453",
             asset: BASE_USDC_ADDRESS,
             payTo: PAY_TO_ADDRESS,
+          },
+          requestBody: {
+            required: true,
+            content: {
+              "application/json": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    reposCount: { type: "number" },
+                    endpointsCount: { type: "number" },
+                    vendorMonthlyUsd: { type: "number" },
+                  },
+                },
+                example: { reposCount: 18, endpointsCount: 25, vendorMonthlyUsd: 3500 },
+              },
+            },
           },
           responses: {
             200: { description: "PQC TCO report", content: { "application/json": { example: tcoSample } } },
@@ -231,6 +263,7 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             asset: BASE_USDC_ADDRESS,
             payTo: PAY_TO_ADDRESS,
           },
+          parameters: [{ name: "scenario", in: "query", required: false, schema: { type: "string", default: "all" } }],
           responses: {
             200: { description: "Calibrated fixture pack" },
             402: { description: "Payment Required (x402 Base USDC)" },
