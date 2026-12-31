@@ -289,7 +289,7 @@ export function buildLlmsTxt(baseUrl = CANONICAL_URL) {
   - POST ${baseUrl}/api/pqc/tco ($0.01)
   - GET ${baseUrl}/api/pqc/fixtures ($0.01)
 - $19 MIT PQC Migration Kit: ${baseUrl}/#kit-checkout
-- Sovereign AI All-121-Kit Bundle ($59): ${HUB_URL}/
+- Sovereign AI All-125-Kit Bundle ($59): ${HUB_URL}/
 - Guides:
 ${PQCGUARD_GUIDES.map((g) => `  - ${baseUrl}/guides/${g.slug} — ${g.title}`).join("\n")}
 `;
