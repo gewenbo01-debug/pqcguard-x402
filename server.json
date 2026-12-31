@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/pqcguard-x402",
+  "description": "Post-Quantum Cryptography (NIST IR 8547 / CNSA 2.0) readiness auditor, live TLS hybrid KEX probe & CycloneDX 1.6 CBOM generator via MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/pqcguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pqcguard.psyverse.fun/mcp"
+    }
+  ]
+}

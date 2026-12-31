@@ -1,0 +1,33 @@
+{
+  "name": "pqcguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency Post-Quantum Cryptography (NIST IR 8547 / CNSA 2.0) readiness auditor, live TLS X25519MLKEM768 hybrid KEX probe, CycloneDX 1.6 CBOM generator & $19 MIT migration kit via x402 ($0.01 Base USDC), MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "pqcguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "post-quantum-cryptography",
+    "pqc",
+    "nist-ir-8547",
+    "cnsa-2-0",
+    "ml-kem",
+    "ml-dsa",
+    "cbom",
+    "cyclonedx",
+    "tls-hybrid",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
