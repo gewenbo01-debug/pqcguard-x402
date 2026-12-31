@@ -1,5 +1,7 @@
 # PQCGuard x402 · Post-Quantum Cryptography & CBOM Auditor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-pqcguard-x402-fc1c6ce1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-pqcguard-x402-fc1c6ce1)
+
 Zero-dependency Post-Quantum Cryptography (NIST IR 8547 / SP 800-131A Rev 3 / CNSA 2.0) readiness auditor, live TLS `X25519MLKEM768` hybrid key-exchange probe, CycloneDX 1.6 CBOM generator & $19 MIT migration kit via Base USDC x402 (`$0.01/call`), Streamable HTTP/stdio MCP & CLI.
 
 ## Links
